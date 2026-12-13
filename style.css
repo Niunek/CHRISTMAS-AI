@@ -1,0 +1,596 @@
+
+:root {
+    --red: #a92727;
+    --dark-red: #641919;
+    --green: #164b32;
+    --gold: #e6bd70;
+    --light-gold: #ffe4a8;
+    --background: #100d0b;
+    --card: #1c1713;
+    --white: #fff8eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAWIGACJA */
+
+.navbar {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: rgba(15, 12, 10, 0.95);
+    border-bottom: 1px solid rgba(230,189,112,0.3);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    color: #e9dfd0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--gold);
+}
+
+.nav-decoration {
+    color: var(--gold);
+    font-size: 30px;
+}
+
+/* GŁÓWNA SEKCJA */
+
+.hero {
+    min-height: 570px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background:
+        radial-gradient(ellipse at 75% 50%, rgba(120,35,20,0.35), transparent 50%),
+        linear-gradient(120deg, #130d0a, #29120f, #10271d);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 650px;
+    z-index: 2;
+}
+
+.small-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: #d3c7b9;
+    max-width: 490px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(120deg, #b83c2d, #8b2020);
+    color: white;
+    padding: 16px 27px;
+    border-radius: 6px;
+    border: 1px solid var(--gold);
+    transition: 0.3s;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.main-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(230,189,112,0.2);
+}
+
+.hero-decoration {
+    width: 320px;
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.christmas-tree {
+    font-size: 220px;
+    filter: drop-shadow(0 0 35px rgba(230,189,112,0.3));
+    animation: glow 3s infinite alternate;
+}
+
+.gift {
+    position: absolute;
+    font-size: 55px;
+}
+
+.gift-one {
+    bottom: 10px;
+    left: 0;
+}
+
+.gift-two {
+    bottom: 0;
+    right: 0;
+}
+
+.star {
+    color: var(--gold);
+    position: absolute;
+    animation: twinkle 2s infinite alternate;
+}
+
+.star-one {
+    top: 10px;
+    left: 25px;
+    font-size: 35px;
+}
+
+.star-two {
+    top: 80px;
+    right: 10px;
+    font-size: 27px;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 15px rgba(230,189,112,0.2)); }
+    to { filter: drop-shadow(0 0 45px rgba(230,189,112,0.65)); }
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.2); }
+}
+
+/* CZAT */
+
+.chat-section {
+    padding: 90px 20px;
+    background: #100e0c;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #a99c8c;
+}
+
+.chat-box {
+    width: min(650px, 100%);
+    margin: auto;
+    border: 1px solid rgba(230,189,112,0.6);
+    background: linear-gradient(145deg, #211813, #100e0c);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 60px rgba(0,0,0,0.4);
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    border-bottom: 1px solid rgba(230,189,112,0.2);
+}
+
+.bot-avatar {
+    width: 48px;
+    height: 48px;
+    background: var(--green);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+}
+
+.chat-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.online {
+    font-size: 11px;
+    color: #9cce9b;
+}
+
+.online-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #6ed77c;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.chat-star {
+    margin-left: auto;
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.chat-messages {
+    height: 330px;
+    padding: 25px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.message {
+    max-width: 85%;
+    padding: 15px 18px;
+    border-radius: 14px;
+    line-height: 1.65;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #33251e;
+    align-self: flex-start;
+    border: 1px solid rgba(230,189,112,0.15);
+}
+
+.user-message {
+    background: #20543b;
+    align-self: flex-end;
+    border: 1px solid rgba(230,189,112,0.2);
+}
+
+.message-button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 12px 17px;
+    background: linear-gradient(120deg, #b83c2d, #8c2525);
+    border: 1px solid var(--gold);
+    color: white;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.message-button:hover {
+    transform: scale(1.04);
+    background: var(--red);
+}
+
+.chat-input-area {
+    display: flex;
+    padding: 15px;
+    gap: 10px;
+    border-top: 1px solid rgba(230,189,112,0.2);
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    background: #100d0b;
+    border: 1px solid rgba(230,189,112,0.4);
+    padding: 15px;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    font-family: inherit;
+}
+
+.chat-input-area input:focus {
+    border-color: var(--gold);
+}
+
+.send-button {
+    width: 50px;
+    border: none;
+    background: var(--red);
+    color: white;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-button:hover {
+    background: #d24b3b;
+}
+
+.chat-footer {
+    text-align: center;
+    padding: 12px;
+    color: var(--gold);
+    font-size: 11px;
+}
+
+/* KARTY */
+
+.features {
+    padding: 50px 10% 100px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    background: #100e0c;
+}
+
+.feature-card {
+    padding: 30px 20px;
+    background: #201813;
+    border: 1px solid rgba(230,189,112,0.2);
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.feature-card div {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #b7a99a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* PODSTRONY PREZENTÓW */
+
+.gift-page {
+    min-height: 85vh;
+    padding: 40px 20px 90px;
+    background:
+        radial-gradient(circle at center, #342016, #100e0c 75%);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.back-button {
+    display: inline-block;
+    color: var(--gold);
+    margin-bottom: 40px;
+}
+
+.gift-content {
+    max-width: 760px;
+    margin: auto;
+    text-align: center;
+}
+
+.gift-icon {
+    font-size: 85px;
+    margin-bottom: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+.gift-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 15px;
+}
+
+.gold-line {
+    color: var(--gold);
+    margin: 20px;
+}
+
+#giftMessage {
+    color: #e4d8c8;
+    line-height: 1.9;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.photo-placeholder {
+    background: #211a15;
+    border: 1px dashed var(--gold);
+    padding: 55px 20px;
+    border-radius: 12px;
+    margin: 35px 0;
+}
+
+.photo-placeholder span {
+    font-size: 55px;
+}
+
+.photo-placeholder p {
+    margin: 12px;
+    color: var(--gold);
+}
+
+.photo-placeholder small {
+    color: #a99c8c;
+}
+
+.wish-box {
+    padding: 30px;
+    background: linear-gradient(135deg, #1d3828, #18251c);
+    border: 1px solid rgba(230,189,112,0.4);
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+.wish-box h2 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: var(--gold);
+}
+
+/* STOPKA */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #82776c;
+    font-size: 12px;
+    background: #0c0a09;
+}
+
+/* ŚNIEG */
+
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: white;
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 100;
+    animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* TELEFONY */
+
+@media (max-width: 750px) {
+    .navbar {
+        padding: 0 5%;
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .nav-decoration {
+        display: none;
+    }
+
+    .hero {
+        padding: 65px 7%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-decoration {
+        width: 220px;
+        height: 220px;
+        margin-top: 35px;
+    }
+
+    .christmas-tree {
+        font-size: 150px;
+    }
+
+    .gift {
+        font-size: 35px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        padding: 30px 7% 60px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .chat-messages {
+        height: 350px;
+        padding: 15px;
+    }
+}

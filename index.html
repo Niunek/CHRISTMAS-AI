@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas AI – Świąteczna magia</title>
+    <meta name="description" content="Odkryj wyjątkowe świąteczne niespodzianki dla całej rodziny.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="snow-container" id="snow"></div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🎄 Christmas <span>AI</span></a>
+
+        <nav>
+            <a href="index.html">Strona główna</a>
+            <a href="#chat">Asystent AI</a>
+            <a href="#about">O projekcie</a>
+        </nav>
+
+        <div class="nav-decoration">✦</div>
+    </header>
+
+    <main id="homePage">
+
+        <section class="hero">
+            <div class="hero-content">
+                <div class="small-label">✦ MAGICZNY CZAS ŚWIĄT ✦</div>
+
+                <h1>Witaj w świecie<br>
+                    <span>Christmas AI</span>
+                </h1>
+
+                <p class="hero-description">
+                    Święta to czas wyjątkowych chwil.
+                    Odkryj niespodzianki przygotowane specjalnie dla Ciebie i Twojej rodziny.
+                </p>
+
+                <a href="#chat" class="main-button">
+                    Odkryj świąteczną magię 🎁
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="christmas-tree">🎄</div>
+                <div class="gift gift-one">🎁</div>
+                <div class="gift gift-two">🎁</div>
+                <div class="star star-one">✦</div>
+                <div class="star star-two">✧</div>
+            </div>
+        </section>
+
+        <section class="chat-section" id="chat">
+
+            <div class="section-heading">
+                <span>NASZ ŚWIĄTECZNY ASYSTENT</span>
+                <h2>Poznaj Christmas AI</h2>
+                <p>Powiedz nam, dla kogo przygotowano niespodziankę.</p>
+            </div>
+
+            <div class="chat-box">
+
+                <div class="chat-header">
+                    <div class="bot-avatar">🎅</div>
+
+                    <div>
+                        <h3>Christmas AI</h3>
+                        <span class="online">
+                            <span class="online-dot"></span>
+                            Asystent jest gotowy
+                        </span>
+                    </div>
+
+                    <div class="chat-star">✦</div>
+                </div>
+
+                <div class="chat-messages" id="messages">
+                    <div class="message bot-message">
+                        Hej! 🎄 Witaj na naszej wyjątkowej świątecznej stronie!
+                        Jestem Christmas AI i pomogę Ci odkryć przygotowane prezenty.
+                        <br><br>
+                        Jak masz na imię lub dla kogo szukasz niespodzianki?
+                    </div>
+                </div>
+
+                <form class="chat-input-area" id="chatForm">
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Napisz tutaj wiadomość..."
+                        autocomplete="off"
+                        maxlength="250"
+                    >
+
+                    <button type="submit" class="send-button">
+                        ➤
+                    </button>
+                </form>
+
+                <div class="chat-footer">
+                    ✨ Każda niespodzianka jest wyjątkowa ✨
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="features" id="about">
+
+            <div class="feature-card">
+                <div>🎁</div>
+                <h3>Wyjątkowe prezenty</h3>
+                <p>Osobiste niespodzianki dla bliskich.</p>
+            </div>
+
+            <div class="feature-card">
+                <div>📸</div>
+                <h3>Rodzinne wspomnienia</h3>
+                <p>Najpiękniejsze chwile zatrzymane na zdjęciach.</p>
+            </div>
+
+            <div class="feature-card">
+                <div>❤️</div>
+                <h3>Osobiste życzenia</h3>
+                <p>Słowa przygotowane specjalnie dla Ciebie.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <main id="giftPage" class="gift-page hidden">
+        <a href="index.html" class="back-button">← Powrót do strony głównej</a>
+
+        <div class="gift-content">
+            <div class="gift-icon">🎁</div>
+            <div class="small-label">WYJĄTKOWA ŚWIĄTECZNA NIESPODZIANKA</div>
+
+            <h1 id="giftTitle">Wesołych Świąt!</h1>
+
+            <div class="gold-line">✦ ❄ ✦</div>
+
+            <p id="giftMessage"></p>
+
+            <div class="photo-placeholder" id="photoPlaceholder">
+                <span>📸</span>
+                <p>Twoje rodzinne wspomnienia</p>
+                <small>Zdjęcia dodamy w kolejnym etapie.</small>
+            </div>
+
+            <div class="wish-box">
+                <h2>🎄 Świąteczne życzenia</h2>
+                <p id="giftWishes"></p>
+            </div>
+
+            <div class="signature">
+                Z miłością, Twoja rodzina ❤️
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Christmas AI © 2026 | Stworzone z ❤️ i świąteczną magią</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+
+{
+  "id": "beata",
+  "name": "Beata",
+  "relation": "Mama",
+  "pageTitle": "Wesołych Świąt, Mamo!",
+  "subtitle": "Dla najważniejszej Mamy na świecie ❤️",
+  "intro": "Mamo, przygotowaliśmy dla Ciebie coś wyjątkowego. Ta strona powstała specjalnie dla Ciebie, ponieważ chcemy pokazać, jak bardzo jesteś dla nas ważna. Nie jest to zwykły prezent, ale kilka słów prosto z naszych serc.",
+  "about": {
+    "title": "Jaka jesteś? ❤️",
+    "text": "Jesteś kochaną, zabawną, wspierającą i pomocną osobą. Zawsze potrafisz znaleźć chwilę dla innych, wysłuchać, doradzić i pomóc, kiedy tego potrzebujemy. Dzięki Tobie nawet zwykłe dni potrafią być wyjątkowe. Twoja dobroć, cierpliwość i poczucie humoru sprawiają, że jesteś niezastąpiona. Cieszymy się, że właśnie Ciebie możemy nazywać naszą Mamą."
+  },
+  "interests": {
+    "title": "Twój mały świat 🌹",
+    "text": "Wiemy, jak bardzo lubisz spędzać czas w swoim ogrodzie. Szczególne miejsce zajmują w nim róże. Każda z nich jest wyjątkowa, a Ty wkładasz dużo serca w dbanie o cały ogród. Lubisz również wspólnie z nami spędzać czas, bawić się i tworzyć kolejne miłe chwile. Chcemy, żebyś zawsze miała czas na to, co sprawia Ci radość."
+  },
+  "reasons": {
+    "title": "Za co Cię kochamy? 💗",
+    "items": [
+      "Za to, że zawsze możemy na Ciebie liczyć.",
+      "Za Twoją pomoc i wsparcie.",
+      "Za cierpliwość, nawet w trudniejszych chwilach.",
+      "Za Twój humor i uśmiech.",
+      "Za to, że potrafisz poprawić nam nastrój.",
+      "Za wspólnie spędzany czas.",
+      "Za Twoją dobroć i wielkie serce.",
+      "Po prostu za to, że jesteś!"
+    ]
+  },
+  "thanks": {
+    "title": "Nasze wielkie podziękowanie ❤️",
+    "text": "Dziękujemy Ci za każdą pomocną dłoń, każde dobre słowo, wsparcie w trudniejszych chwilach i cierpliwość, nawet wtedy, gdy nie zawsze jest łatwo. Dziękujemy za wszystkie starania, troskę i czas, który nam poświęcasz. Wiemy, że nie zawsze potrafimy to odpowiednio pokazać, ale naprawdę doceniamy wszystko, co dla nas robisz. Chcemy, żebyś wiedziała, że jesteś dla nas kimś niezastąpionym."
+  },
+  "wishes": {
+    "title": "Nasze świąteczne życzenia 🎄",
+    "text": "Mamo, życzymy Ci przede wszystkim dużo zdrowia, szczęścia, spokoju i spełnienia wszystkich marzeń. Niech każdy dzień przynosi Ci powody do uśmiechu, a wszystkie troski ustępują miejsca pięknym chwilom. Życzymy Ci mnóstwa miłości, odpoczynku, radości, energii do realizowania planów i samych dobrych ludzi wokół. Niech nigdy nie zabraknie Ci czasu na swoje pasje, piękny ogród i chwile spędzone z rodziną. A Twój ogród niech zawsze rozkwita tak pięknie, jak Twoje serce!",
+    "signoff": "Wesołych Świąt, Mamo! Kochamy Cię! ❤️"
+  },
+  "quiz": {
+    "title": "Jak dobrze znamy naszą Mamę? 🎅",
+    "description": "Czas na mały rodzinny quiz! Sprawdźmy, ile pamiętamy o naszej Mamie.",
+    "questions": [
+      {
+        "question": "Jakie kwiaty Mama ma w swoim ogrodzie najwięcej?",
+        "answers": ["Tulipany", "Róże", "Słoneczniki"],
+        "correct": 1
+      },
+      {
+        "question": "Co Mama lubi robić razem z nami?",
+        "answers": ["Bawić się i spędzać czas", "Tylko oglądać telewizję", "Unikać wspólnych zabaw"],
+        "correct": 0
+      },
+      {
+        "question": "Jaka jest nasza Mama?",
+        "answers": ["Zawsze obojętna", "Kochana, zabawna i pomocna", "Nigdy się nie uśmiecha"],
+        "correct": 1
+      }
+    ],
+    "ending": "Brawo! Najważniejsze jest to, że znamy i kochamy naszą Mamę! ❤️"
+  },
+  "surprise": {
+    "button": "Otwórz swoją niespodziankę 🎁",
+    "title": "Mamo, jesteś naszym skarbem!",
+    "text": "Możemy mieć wiele prezentów, ale żadnego nie da się porównać z tym, że mamy właśnie Ciebie. Chcemy, żebyś zawsze pamiętała, jak bardzo jesteś kochana i jak wiele dla nas znaczysz. Nie tylko od święta, ale każdego dnia. Dziękujemy, że jesteś. ❤️"
+  },
+  "final": {
+    "title": "Na koniec chcemy powiedzieć tylko jedno...",
+    "text": "Dobrze, że jesteś. Dziękujemy za wszystko, Mamo!",
+    "signoff": "Kochamy Cię! ❤️"
+  }
+}
