@@ -1,0 +1,71 @@
+
+{
+  "id": "jagoda",
+  "name": "Jagoda",
+  "relation": "Siostra",
+  "pageTitle": "Wesołych Świąt, Jagódko!",
+  "subtitle": "Dla najlepszej siostry na świecie ❤️",
+  "intro": "Jagoda! Ta strona jest specjalnie dla Ciebie. Chociaż czasami potrafisz trochę powkurzać, to i tak jesteś jedną z najważniejszych osób w moim życiu. Niech te Święta będą dla Ciebie pełne radości!",
+  "about": {
+    "title": "Nasza wyjątkowa Jagoda",
+    "text": "Jesteś słodka, kochana i pełna energii. Czasami trochę wnerwiasz, ale chyba właśnie na tym polega bycie siostrą! Masz w sobie coś wyjątkowego i nie da się Ciebie zastąpić."
+  },
+  "interests": {
+    "title": "Co sprawia Ci radość?",
+    "text": "Najbardziej lubisz się bawić, szczególnie wtedy, kiedy możemy robić to razem. Wspólne zabawy, śmiech i wygłupy to chwile, które warto zapamiętać."
+  },
+  "reasons": {
+    "title": "Dlaczego jesteś najlepszą siostrą?",
+    "items": [
+      "Bo jesteś niesamowicie kochana.",
+      "Bo potrafisz poprawić humor.",
+      "Bo jesteś pomocna.",
+      "Bo lubisz spędzać ze mną czas.",
+      "Bo dzięki Tobie nigdy nie jest nudno.",
+      "Bo nawet kiedy wnerwiasz, nadal Cię uwielbiam.",
+      "Bo jesteś wyjątkowa.",
+      "Bo jesteś najlepszą siostrą na świecie!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Jagódko!",
+    "text": "Dziękuję Ci za wszystkie wspólne zabawy, śmiechy i chwile spędzone razem. Dziękuję, że jesteś taka kochana i pomocna. Nawet nasze małe sprzeczki są częścią tego, co sprawia, że bycie rodzeństwem jest takie wyjątkowe."
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci wszystkiego, co najlepsze! Dużo zdrowia, szczęścia, uśmiechu, wspaniałych prezentów, spełnienia marzeń i mnóstwa powodów do radości. Niech każdy dzień przynosi Ci coś pięknego!",
+    "signoff": "Wesołych Świąt, Jagódko! ❤️"
+  },
+  "quiz": {
+    "title": "Siostrzany quiz!",
+    "description": "Sprawdźmy, czy znasz odpowiedzi na pytania o nas!",
+    "questions": [
+      {
+        "question": "Co Jagoda najbardziej lubi robić?",
+        "answers": ["Spać cały dzień", "Bawić się", "Odrabiać lekcje"],
+        "correct": 1
+      },
+      {
+        "question": "Z kim Jagoda lubi się bawić?",
+        "answers": ["Ze mną!", "Z nikim", "Z robotem"],
+        "correct": 0
+      },
+      {
+        "question": "Czy Jagoda czasami wnerwia swojego brata?",
+        "answers": ["Nigdy!", "No dobra, czasami", "Zawsze!"],
+        "correct": 1
+      }
+    ],
+    "ending": "Brawo! Oficjalnie potwierdzono: Jagoda to najlepsza siostra! 🎉"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Mała wiadomość dla Ciebie ❤️",
+    "text": "Jagódko, pamiętaj, że jesteś naprawdę wyjątkowa. Nawet jeśli czasami się kłócimy albo mnie wnerwiasz, zawsze będziesz moją kochaną siostrzyczką. Nie zamieniłbym Cię na żadną inną!"
+  },
+  "final": {
+    "title": "Najlepsza siostra na świecie!",
+    "text": "Pamiętaj, że zawsze możesz na mnie liczyć. Życzę Ci mnóstwa szczęścia, radości i pięknych chwil. Cieszę się, że mam właśnie Ciebie za siostrę!",
+    "signoff": "Twój brat ❤️"
+  }
+}

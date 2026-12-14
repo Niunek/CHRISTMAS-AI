@@ -1,0 +1,71 @@
+
+{
+  "id": "zosia",
+  "name": "Zosia",
+  "relation": "Babcia",
+  "pageTitle": "Wesołych Świąt, Babciu!",
+  "subtitle": "Dla najukochańszej Babci na świecie ❤️",
+  "intro": "Kochana Babciu! Ta strona powstała specjalnie dla Ciebie. Chcę Ci podziękować za Twoją dobroć, pomoc i wsparcie. Jesteś bardzo ważną częścią naszej rodziny!",
+  "about": {
+    "title": "Nasza kochana Babcia",
+    "text": "Jesteś osobą pełną miłości, ciepła i dobroci. Zawsze można na Ciebie liczyć, a Twoja pomoc i wsparcie znaczą naprawdę wiele. Masz wielkie serce i potrafisz sprawić, że inni czują się ważni."
+  },
+  "interests": {
+    "title": "To, co w Tobie wyjątkowe",
+    "text": "Najbardziej wyjątkowa jest Twoja troska o bliskich. Zawsze starasz się pomagać, wspierać i być obok wtedy, kiedy ktoś Cię potrzebuje. To właśnie takie rzeczy sprawiają, że jesteś tak wspaniałą Babcią."
+  },
+  "reasons": {
+    "title": "Za co Cię kochamy?",
+    "items": [
+      "Za Twoje ogromne serce.",
+      "Za to, że zawsze jesteś pomocna.",
+      "Za wsparcie, które nam dajesz.",
+      "Za Twoją dobroć i troskę.",
+      "Za to, że można na Ciebie liczyć.",
+      "Za ciepło, którym otaczasz rodzinę.",
+      "Za wszystkie dobre chwile.",
+      "Za to, że jesteś najlepszą Babcią!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Babciu!",
+    "text": "Dziękuję Ci za wszystko, co dla mnie robisz. Za każdą pomoc, każde dobre słowo, wsparcie i troskę. Nie zawsze potrafię powiedzieć, jak bardzo to doceniam, ale chcę, żebyś wiedziała, że jesteś dla mnie naprawdę ważna."
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci wszystkiego, co najlepsze! Przede wszystkim dużo zdrowia, szczęścia, spokoju, radości, spełnienia marzeń i samych pięknych dni. Niech każdy dzień przynosi Ci powody do uśmiechu, a wokół Ciebie zawsze będą kochający ludzie.",
+    "signoff": "Wesołych Świąt, Babciu! ❤️"
+  },
+  "quiz": {
+    "title": "Babciu, czas na quiz!",
+    "description": "Sprawdźmy, czy znasz odpowiedzi na kilka pytań!",
+    "questions": [
+      {
+        "question": "Jaka jest Babcia Zosia?",
+        "answers": ["Kochana i pomocna", "Zawsze niezadowolona", "Niecierpliwa"],
+        "correct": 0
+      },
+      {
+        "question": "Co Babcia daje swojej rodzinie?",
+        "answers": ["Tylko zadania", "Wsparcie i miłość", "Same zagadki"],
+        "correct": 1
+      },
+      {
+        "question": "Za co jesteśmy Babci wdzięczni?",
+        "answers": ["Za wszystko!", "Za nic", "Tylko za prezenty"],
+        "correct": 0
+      }
+    ],
+    "ending": "Brawo! Babcia Zosia zasługuje na wszystkie możliwe punkty! 🎉"
+  },
+  "surprise": {
+    "button": "Otwórz wiadomość dla Babci",
+    "title": "Kochamy Cię, Babciu! ❤️",
+    "text": "Babciu, jesteś jedną z najważniejszych osób w naszej rodzinie. Dziękuję Ci za Twoje wielkie serce, pomoc i wsparcie. Pamiętaj, że bardzo Cię kocham i zawsze będziesz dla mnie wyjątkowa!"
+  },
+  "final": {
+    "title": "Najlepsza Babcia na świecie!",
+    "text": "Niech nigdy nie zabraknie Ci miłości, szczęścia i powodów do radości. Dziękuję, że jesteś!",
+    "signoff": "Twój wnuk ❤️"
+  }
+}

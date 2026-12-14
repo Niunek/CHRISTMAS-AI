@@ -1,0 +1,71 @@
+
+{
+  "id": "michal",
+  "name": "Michał",
+  "relation": "Tata",
+  "pageTitle": "Wesołych Świąt, Tato!",
+  "subtitle": "Dla najlepszego Taty na świecie ❤️",
+  "intro": "Tato, ta strona jest specjalnie dla Ciebie! Chcę Ci podziękować za wszystko, co robisz dla naszej rodziny. Za Twoją pomoc, pracowitość i każdą wspólną chwilę.",
+  "about": {
+    "title": "Kilka słów o Tobie",
+    "text": "Jesteś osobą pomocną, pracowitą i zawsze można na Ciebie liczyć. Potrafisz znaleźć rozwiązanie wielu problemów, a kiedy coś wymaga naprawy lub zrobienia, nie boisz się zakasać rękawów."
+  },
+  "interests": {
+    "title": "Co lubisz robić?",
+    "text": "Lubisz majsterkować, tworzyć i naprawiać różne rzeczy. Ale równie ważne jest dla Ciebie spędzanie czasu z rodziną. I właśnie te wspólne chwile są naprawdę wyjątkowe."
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za to, że zawsze chętnie pomagasz.",
+      "Za Twoją pracowitość i wytrwałość.",
+      "Za to, że można na Ciebie liczyć.",
+      "Za wszystkie rzeczy, które robisz dla rodziny.",
+      "Za Twoje pomysły i zdolności do majsterkowania.",
+      "Za wspólnie spędzony czas.",
+      "Za to, że nie poddajesz się przy trudnych zadaniach.",
+      "Po prostu za to, że jesteś naszym Tatą!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Tato!",
+    "text": "Dziękuję Ci za każdą pomoc, za czas, który nam poświęcasz, za Twoją pracę i za wszystkie małe oraz duże rzeczy, które robisz dla naszej rodziny. Nie zawsze mówi się o tym na co dzień, ale naprawdę to doceniam."
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci dużo zdrowia, szczęścia, spokoju, spełnienia marzeń i mnóstwa powodów do radości. Niech nie zabraknie Ci energii do realizowania swoich pomysłów, czasu na majsterkowanie i wielu pięknych chwil z rodziną.",
+    "signoff": "Wesołych Świąt, Tato! ❤️"
+  },
+  "quiz": {
+    "title": "Jak dobrze znasz swojego Tatę?",
+    "description": "Sprawdźmy, czy pamiętasz kilka rzeczy o sobie!",
+    "questions": [
+      {
+        "question": "Co Tata lubi robić w wolnym czasie?",
+        "answers": ["Majsterkować", "Spać cały dzień", "Oglądać tylko telewizję"],
+        "correct": 0
+      },
+      {
+        "question": "Co jest dla Taty ważne?",
+        "answers": ["Tylko praca", "Spędzanie czasu z rodziną", "Wieczne siedzenie samemu"],
+        "correct": 1
+      },
+      {
+        "question": "Jaki jest Tata?",
+        "answers": ["Pomocny i pracowity", "Zawsze niezainteresowany", "Niecierpliwy i leniwy"],
+        "correct": 0
+      }
+    ],
+    "ending": "Brawo! Tata zdecydowanie zasługuje na komplet punktów! 🎉"
+  },
+  "surprise": {
+    "button": "Otwórz specjalną wiadomość",
+    "title": "Dla Ciebie, Tato ❤️",
+    "text": "Tato, jesteś osobą, na którą zawsze można liczyć. Dziękuję, że jesteś, pomagasz i znajdujesz dla nas czas. Jesteś naprawdę wyjątkowy!"
+  },
+  "final": {
+    "title": "Najlepszy Tata!",
+    "text": "Pamiętaj, że żadna rzecz, którą dla nas robisz, nie pozostaje niezauważona. Dziękuję za wszystko!",
+    "signoff": "Twój syn ❤️"
+  }
+}
