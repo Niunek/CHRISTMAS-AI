@@ -1,0 +1,71 @@
+
+{
+  "id": "grandpa",
+  "name": "Leszek",
+  "relation": "Dziadek",
+  "pageTitle": "Wesołych Świąt, Dziadku!",
+  "subtitle": "Dla najlepszego Dziadka na świecie ❤️",
+  "intro": "Kochany Dziadku Leszku! Ta strona powstała specjalnie dla Ciebie. Chcę Ci podziękować za wszystko, co dla nas robisz, za Twoją pomoc, pracowitość i dobre serce. Jesteś naprawdę wyjątkową osobą!",
+  "about": {
+    "title": "Kilka słów o Tobie",
+    "text": "Jesteś człowiekiem, na którego zawsze można liczyć. Pomocny, pracowity i życzliwy. Zawsze starasz się pomagać innym i troszczysz się o swoją rodzinę. Twoje dobre serce i zaangażowanie są czymś, co naprawdę podziwiam."
+  },
+  "interests": {
+    "title": "Krzyżówki i teleturnieje!",
+    "text": "Lubisz rozwiązywać krzyżówki, sprawdzać swoją wiedzę i oglądać teleturnieje. Kto wie, może pewnego dnia zgarniesz główną nagrodę? Jedno jest pewne – w rodzinnym konkursie wiedzy jesteś poważnym przeciwnikiem!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za Twoją ogromną pomocność.",
+      "Za pracowitość i zaangażowanie.",
+      "Za dobre serce.",
+      "Za to, że zawsze można na Ciebie liczyć.",
+      "Za wszystkie dobre rady.",
+      "Za troskę o rodzinę.",
+      "Za wspólnie spędzone chwile.",
+      "Po prostu za to, że jesteś najlepszym Dziadkiem!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Dziadku!",
+    "text": "Dziękuję Ci za wszystko, co dla mnie robisz. Za pomoc, wsparcie, dobre słowa i każdą chwilę, którą możemy spędzić razem. Doceniam Twoją pracowitość i to, że zawsze starasz się być dla nas oparciem. Dziękuję, że jesteś!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci wszystkiego, co najlepsze! Dużo zdrowia, szczęścia, spokoju, radości i spełnienia wszystkich marzeń. Niech każdy dzień przynosi Ci powody do uśmiechu, a krzyżówki zawsze mają łatwe hasła i teleturnieje same podpowiadają poprawne odpowiedzi!",
+    "signoff": "Wesołych Świąt, Dziadku Leszku! ❤️"
+  },
+  "quiz": {
+    "title": "Wielki teleturniej Dziadka Leszka!",
+    "description": "Czas sprawdzić wiedzę! Dziadku, gotowy na wyzwanie?",
+    "questions": [
+      {
+        "question": "Co Dziadek lubi rozwiązywać?",
+        "answers": ["Krzyżówki", "Równania matematyczne", "Zagadki kosmiczne"],
+        "correct": 0
+      },
+      {
+        "question": "Co lubi oglądać Dziadek?",
+        "answers": ["Teleturnieje", "Tylko bajki", "Programy o kosmosie"],
+        "correct": 0
+      },
+      {
+        "question": "Jaki jest Dziadek Leszek?",
+        "answers": ["Pomocny i pracowity", "Zawsze leniwy", "Niechętny do pomocy"],
+        "correct": 0
+      }
+    ],
+    "ending": "BRAWO! Dziadek Leszek wygrywa główną nagrodę – tytuł najlepszego Dziadka! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz specjalną wiadomość",
+    "title": "Dla Ciebie, Dziadku! ❤️",
+    "text": "Dziadku, dziękuję Ci za Twoje wielkie serce, pomoc i wszystko, co dla nas robisz. Życzę Ci, żebyś zawsze miał powody do radości, dużo zdrowia i samych pięknych chwil. Jesteś naprawdę wyjątkowy!"
+  },
+  "final": {
+    "title": "Najlepszy Dziadek na świecie!",
+    "text": "Pamiętaj, że jesteś dla nas bardzo ważny. Żadna krzyżówka ani teleturniej nie są tak wartościowe jak czas spędzony z rodziną. Dziękuję Ci za wszystko!",
+    "signoff": "Twój wnuk ❤️"
+  }
+}

@@ -1,0 +1,71 @@
+
+{
+  "id": "natalia",
+  "name": "Natalia",
+  "relation": "Ciocia",
+  "pageTitle": "Wesołych Świąt, Ciociu!",
+  "subtitle": "Dla wyjątkowej Cioci Beni ❤️",
+  "intro": "Kochana Ciociu! Ta strona jest specjalnie dla Ciebie. Chcę Ci podziękować za Twoją pomoc, cierpliwość i wsparcie. Zawsze potrafisz znaleźć chwilę, żeby mi pomóc, nawet kiedy czeka mnie kolejna rozprawka albo opowiadanie!",
+  "about": {
+    "title": "Kilka słów o Tobie",
+    "text": "Jesteś osobą pomocną, życzliwą i taką, na którą zawsze można liczyć. Potrafisz poświęcić swój czas, żeby komuś pomóc, doradzić i znaleźć dobre rozwiązanie. Twoja obecność naprawdę wiele znaczy."
+  },
+  "interests": {
+    "title": "Twoja supermoc",
+    "text": "Twoją wyjątkową supermocą jest pomaganie innym! Szczególnie wtedy, gdy pojawia się szkolne wyzwanie, rozprawka lub opowiadanie do napisania. Z Tobą nawet trudniejsze zadania stają się łatwiejsze!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za to, że zawsze chętnie pomagasz.",
+      "Za Twoją cierpliwość.",
+      "Za dobre rady i wsparcie.",
+      "Za poświęcony nam czas.",
+      "Za to, że można na Ciebie liczyć.",
+      "Za pomoc w szkolnych zadaniach.",
+      "Za Twoją życzliwość i dobre serce.",
+      "Za to, że jesteś tak wspaniałą Ciocią!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Ciociu!",
+    "text": "Dziękuję Ci za każdą pomoc, za wszystkie rady i za czas, który mi poświęcasz. Dziękuję za wspieranie mnie, kiedy nie wiem, jak coś napisać lub od czego zacząć. Doceniam wszystko, co dla mnie robisz, nawet jeśli nie zawsze mówię o tym na głos."
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci wszystkiego, co najlepsze! Dużo zdrowia, szczęścia, spokoju, spełnienia marzeń, mnóstwa uśmiechu i samych cudownych chwil. Niech każdy dzień przynosi Ci radość, a wszystkie Twoje plany kończą się sukcesem!",
+    "signoff": "Wesołych Świąt, Ciociu! ❤️"
+  },
+  "quiz": {
+    "title": "Quiz dla Cioci Beni!",
+    "description": "Sprawdźmy, czy znasz swoją rodzinną supermoc!",
+    "questions": [
+      {
+        "question": "W czym Ciocia często pomaga?",
+        "answers": ["W rozprawkach i opowiadaniach", "W budowaniu rakiet", "W programowaniu robotów"],
+        "correct": 0
+      },
+      {
+        "question": "Jaka jest Ciocia?",
+        "answers": ["Pomocna i wspierająca", "Zawsze zajęta sobą", "Niecierpliwa"],
+        "correct": 0
+      },
+      {
+        "question": "Za co jesteśmy Cioci wdzięczni?",
+        "answers": ["Za wszystko!", "Tylko za prezenty", "Za nic"],
+        "correct": 0
+      }
+    ],
+    "ending": "Brawo! Ciocia Benia zdobywa tytuł rodzinnej mistrzyni pomagania! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Specjalnie dla Ciebie, Ciociu! ❤️",
+    "text": "Ciociu, dziękuję, że zawsze mogę na Ciebie liczyć. Nawet kiedy przychodzę z kolejną rozprawką lub opowiadaniem do napisania, znajdujesz czas, żeby mi pomóc. Jesteś naprawdę wyjątkowa i bardzo się cieszę, że mam taką Ciocię!"
+  },
+  "final": {
+    "title": "Najlepsza Ciocia!",
+    "text": "Pamiętaj, że Twoja pomoc, dobroć i wsparcie nigdy nie pozostają niezauważone. Dziękuję Ci za wszystko i życzę Ci samych pięknych chwil!",
+    "signoff": "Twój siostrzeniec ❤️"
+  }
+}
