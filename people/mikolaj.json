@@ -1,0 +1,71 @@
+
+{
+  "id": "mikolaj",
+  "name": "Mikołaj",
+  "relation": "Wujek",
+  "pageTitle": "Wesołych Świąt, Wujku!",
+  "subtitle": "Człowiek, który naprawi każdy samochód! 🚗",
+  "intro": "Wujku Mikołaju! Ta strona jest specjalnie dla Ciebie. Jesteś człowiekiem, który potrafi poradzić sobie z niemal każdą samochodową awarią. Prawdziwy mechanik z powołania!",
+  "about": {
+    "title": "Mechaniczny geniusz",
+    "text": "Masz wyjątkową umiejętność naprawiania samochodów. Kiedy coś przestaje działać, Ty potrafisz znaleźć rozwiązanie. Można powiedzieć, że żaden samochód nie ma przed Tobą tajemnic!"
+  },
+  "interests": {
+    "title": "Samochody to Twoja specjalność",
+    "text": "Naprawianie samochodów to coś, w czym jesteś naprawdę dobry. Inni widzą awarię, a Ty widzisz kolejne zadanie do wykonania!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za Twoją wiedzę i umiejętności.",
+      "Za pomocność.",
+      "Za pracowitość.",
+      "Za to, że nie boisz się wyzwań.",
+      "Za umiejętność znajdowania rozwiązań.",
+      "Za wspólne chwile.",
+      "Za Twoją obecność w rodzinie.",
+      "Za to, że jesteś wyjątkowym Wujkiem!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Wujku!",
+    "text": "Dziękuję Ci za Twoją pomoc, życzliwość i wszystkie dobre chwile. Podziwiam Twoje umiejętności i to, że potrafisz poradzić sobie z tyloma rzeczami. Oby nigdy nie zabrakło Ci energii do realizowania swoich pasji!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci dużo zdrowia, szczęścia, pieniędzy, spełnienia marzeń i samych udanych dni. Niech wszystkie samochody działają bez awarii, klucze nigdy się nie gubią, a każda naprawa kończy się sukcesem!",
+    "signoff": "Wesołych Świąt, Wujku Mikołaju! ❤️"
+  },
+  "quiz": {
+    "title": "Mechaniczny teleturniej!",
+    "description": "Sprawdźmy wiedzę naszego mechanika!",
+    "questions": [
+      {
+        "question": "Co potrafi naprawić Mikołaj?",
+        "answers": ["Każdy samochód", "Tylko rower", "Wyłącznie zegarki"],
+        "correct": 0
+      },
+      {
+        "question": "Co jest specjalnością Mikołaja?",
+        "answers": ["Gotowanie", "Mechanika samochodowa", "Fotografia"],
+        "correct": 1
+      },
+      {
+        "question": "Co powinno się stać po dobrej naprawie?",
+        "answers": ["Samochód powinien działać", "Zniknąć", "Zamienić się w rower"],
+        "correct": 0
+      }
+    ],
+    "ending": "Mikołaj zdobywa tytuł rodzinnego mistrza mechaniki! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz specjalną wiadomość",
+    "title": "Wiadomość dla mechanika ❤️",
+    "text": "Wujku, życzę Ci, żeby w życiu wszystko działało tak dobrze jak samochody po Twojej naprawie! Dziękuję, że jesteś i życzę Ci samych sukcesów!"
+  },
+  "final": {
+    "title": "Wujek Mikołaj – mistrz mechaniki!",
+    "text": "Niech żadna awaria nie popsuje Ci humoru, a każdy dzień będzie pełen dobrych wiadomości!",
+    "signoff": "Twój siostrzeniec ❤️"
+  }
+}

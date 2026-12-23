@@ -1,0 +1,71 @@
+
+{
+  "id": "maciej",
+  "name": "Maciej",
+  "relation": "Wujek",
+  "pageTitle": "Wesołych Świąt, Wujku!",
+  "subtitle": "Rodzinny mistrz dostarczania paczek 📦",
+  "intro": "Wujku Macieju! Ta strona jest specjalnie dla Ciebie. Dziękuję Ci za wszystkie wspólne chwile, dobre słowo i za to, że jesteś częścią naszej rodziny!",
+  "about": {
+    "title": "Kilka słów o Tobie",
+    "text": "Jesteś wyjątkowym człowiekiem, a Twoja specjalność to dostarczanie paczek! Można powiedzieć, że jesteś rodzinnym kurierem specjalnym. Zawsze coś się dzieje, a Ty masz swoją misję do wykonania!"
+  },
+  "interests": {
+    "title": "Misja: dostawa!",
+    "text": "Dostarczanie paczek to Twoja specjalność. Życzymy Ci samych lekkich przesyłek, krótkich tras i zawsze dobrego adresu!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za to, że jesteś częścią naszej rodziny.",
+      "Za Twoją obecność.",
+      "Za wspólne chwile.",
+      "Za poczucie humoru.",
+      "Za dobre słowo.",
+      "Za wszystkie miłe gesty.",
+      "Za to, że można na Ciebie liczyć.",
+      "Za to, że jesteś naszym Wujkiem!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Wujku!",
+    "text": "Dziękuję Ci za wszystkie wspólne chwile, życzliwość i obecność. Życzę Ci, żeby każda Twoja podróż kończyła się sukcesem, a każda paczka trafiała dokładnie tam, gdzie powinna!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Dużo zdrowia, szczęścia, spokoju, spełnienia marzeń i mnóstwa powodów do radości. Niech każda trasa będzie udana, paczki lekkie, a dni pełne uśmiechu!",
+    "signoff": "Wesołych Świąt, Wujku Macieju! ❤️"
+  },
+  "quiz": {
+    "title": "Wielki test kuriera!",
+    "description": "Czy Maciej zna się na dostawach?",
+    "questions": [
+      {
+        "question": "Jaka jest specjalność Macieja?",
+        "answers": ["Dostarczanie paczek", "Naprawianie samochodów", "Gotowanie"],
+        "correct": 0
+      },
+      {
+        "question": "Co jest najważniejsze w dostawie?",
+        "answers": ["Zgubienie paczki", "Dotarcie do celu", "Zapomnienie adresu"],
+        "correct": 1
+      },
+      {
+        "question": "Jaki tytuł należy się Maciejowi?",
+        "answers": ["Mistrz paczek", "Król kanapek", "Kapitan telewizora"],
+        "correct": 0
+      }
+    ],
+    "ending": "Dostawa zakończona sukcesem! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz wiadomość",
+    "title": "Specjalna przesyłka! 📦",
+    "text": "W tej paczce znajduje się ogromne podziękowanie za to, że jesteś częścią naszej rodziny. Życzę Ci samych pięknych chwil i mnóstwa szczęścia!"
+  },
+  "final": {
+    "title": "Wujek Maciej – dostawa wyjątkowości!",
+    "text": "Niech każda kolejna przesyłka przynosi coś dobrego, a życie dostarcza Ci samych powodów do radości!",
+    "signoff": "Twój bratanek ❤️"
+  }
+}

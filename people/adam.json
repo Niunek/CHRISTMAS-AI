@@ -1,0 +1,71 @@
+
+{
+  "id": "adam",
+  "name": "Adam",
+  "relation": "Wujek",
+  "pageTitle": "Wesołych Świąt, Wujku!",
+  "subtitle": "Rodzinny specjalista od poprawiania humoru 😂",
+  "intro": "Wujku Adamie! Ta strona jest specjalnie dla Ciebie. Z Tobą nigdy nie jest nudno, bo zawsze potrafisz powiedzieć coś śmiesznego i rozbawić innych. Rodzinny humor to Twoja specjalność!",
+  "about": {
+    "title": "Człowiek z poczuciem humoru",
+    "text": "Jesteś osobą, która potrafi rozluźnić atmosferę i wywołać uśmiech na twarzach innych. Nigdy nie wiadomo, co za chwilę powiesz, ale jedno jest pewne – nuda raczej nam nie grozi!"
+  },
+  "interests": {
+    "title": "Śmiech to Twoja supermoc",
+    "text": "Twoją specjalnością jest rzucanie zabawnymi tekstami. Nawet zwykła rozmowa może dzięki Tobie zamienić się w niezły kabaret!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za Twoje poczucie humoru.",
+      "Za zabawne teksty.",
+      "Za to, że potrafisz poprawić humor.",
+      "Za wspólne śmiechy.",
+      "Za pozytywną energię.",
+      "Za to, że nie pozwalasz nam się nudzić.",
+      "Za Twoją obecność.",
+      "Za to, że jesteś wyjątkowym Wujkiem!"
+    ]
+  },
+  "thanks": {
+    "title": "Dziękuję Ci, Wujku!",
+    "text": "Dziękuję Ci za wszystkie śmieszne sytuacje, zabawne teksty i chwile, w których dzięki Tobie pojawia się uśmiech. Oby nigdy nie zabrakło Ci powodów do śmiechu i energii do rozbawiania całej rodziny!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci dużo zdrowia, szczęścia, spełnienia marzeń, samych sukcesów i mnóstwa radości. Niech każdy dzień będzie pełen śmiechu, dobrych ludzi i pozytywnych niespodzianek!",
+    "signoff": "Wesołych Świąt, Wujku Adamie! ❤️"
+  },
+  "quiz": {
+    "title": "Wielki test humoru!",
+    "description": "Czy Adam zna się na rozśmieszaniu?",
+    "questions": [
+      {
+        "question": "Jaka jest specjalność Adama?",
+        "answers": ["Naprawianie aut", "Rozśmieszanie ludzi", "Dostarczanie paczek"],
+        "correct": 1
+      },
+      {
+        "question": "Co Adam potrafi zrobić nawet w zwykłej rozmowie?",
+        "answers": ["Powiedzieć coś śmiesznego", "Zasnąć na stojąco", "Zgubić cały dom"],
+        "correct": 0
+      },
+      {
+        "question": "Jaki tytuł należy się Adamowi?",
+        "answers": ["Rodzinny komik", "Król ciszy", "Mistrz nudy"],
+        "correct": 0
+      }
+    ],
+    "ending": "Gratulacje! Adam zdobywa nagrodę za najlepszy humor! 😂🏆"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Wiadomość dla Ciebie!",
+    "text": "Wujku Adamie, nigdy nie trać swojego poczucia humoru. Świat potrzebuje ludzi, którzy potrafią wywołać uśmiech nawet w zwykły dzień. Dziękuję za wszystkie wspólne śmiechy!"
+  },
+  "final": {
+    "title": "Wujek Adam – mistrz żartów!",
+    "text": "Życzę Ci, żebyś zawsze miał powód do śmiechu, a Twoje żarty nigdy się nie kończyły. Dziękuję, że jesteś!",
+    "signoff": "Twój brataniec ❤️"
+  }
+}
