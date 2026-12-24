@@ -1,0 +1,78 @@
+{
+    "id": "marta",
+    "name": "Marta",
+    "relation": "Ciocia",
+    "pageTitle": "Wesołych Świąt, Ciociu Marta!",
+    "subtitle": "Wyjątkowa niespodzianka przygotowana z myślą o Tobie ❤️",
+    "intro": "Ciociu Marta, ta strona powstała specjalnie dla Ciebie. Niech będzie małym świątecznym przypomnieniem, jak ważna jesteś dla naszej rodziny.",
+    "about": {
+        "title": "❤️ Kilka słów o Tobie",
+        "text": "Jesteś ważną częścią naszej rodziny. Chciałem przygotować dla Ciebie coś osobistego, co wywoła uśmiech i pokaże, że o Tobie pamiętam."
+    },
+    "interests": {
+        "title": "✨ Twój wyjątkowy rozdział",
+        "text": "Każdy z nas ma swoje pasje, ulubione chwile i małe rzeczy, które sprawiają radość. Ten rozdział zostawiamy na wspomnienia i rzeczy, które jeszcze razem przeżyjemy."
+    },
+    "reasons": {
+        "title": "💛 Za co Cię cenię",
+        "items": [
+            "Za to, że jesteś częścią naszej rodziny.",
+            "Za wszystkie wspólne chwile i rodzinne spotkania.",
+            "Za to, że jesteś po prostu sobą.",
+            "Za wspomnienia, które już mamy, i te, które dopiero przed nami."
+        ]
+    },
+    "thanks": {
+        "title": "🎄 Dziękuję Ci",
+        "text": "Dziękuję za obecność w naszym rodzinnym życiu i za wszystkie chwile, które możemy spędzać razem. Mam nadzieję, że ta mała niespodzianka sprawi Ci przyjemność."
+    },
+    "wishes": {
+        "title": "🌟 Świąteczne życzenia",
+        "text": "Życzę Ci zdrowia, szczęścia, spokoju, mnóstwa powodów do radości oraz spełnienia marzeń. Niech każdy dzień przynosi coś dobrego, a Święta będą pełne ciepła i rodzinnej atmosfery.",
+        "signoff": "Wesołych Świąt! ❤️"
+    },
+    "quiz": {
+        "title": "🎁 Mały świąteczny quiz",
+        "description": "Kilka lekkich pytań na świąteczny nastrój!",
+        "questions": [
+            {
+                "question": "Jaki kolor najczęściej kojarzy się ze Świętami?",
+                "answers": [
+                    "Zielony",
+                    "Różowy",
+                    "Szary"
+                ],
+                "correct": 0
+            },
+            {
+                "question": "Co tradycyjnie ozdabiamy bombkami?",
+                "answers": [
+                    "Choinkę",
+                    "Rower",
+                    "Lodówkę"
+                ],
+                "correct": 0
+            },
+            {
+                "question": "Co jest najważniejsze w Święta?",
+                "answers": [
+                    "Bycie razem",
+                    "Pośpiech",
+                    "Robienie zakupów"
+                ],
+                "correct": 0
+            }
+        ],
+        "ending": "Dziękuję za udział! Najważniejsza jest wspólna radość. 🎄"
+    },
+    "surprise": {
+        "button": "Otwórz małą niespodziankę 🎁",
+        "title": "❤️ Specjalnie dla Ciebie",
+        "text": "Ciociu Marta, pamiętaj, że jesteś ważną częścią naszej rodziny. Dużo uśmiechu i samych pięknych chwil!"
+    },
+    "final": {
+        "title": "✨ Na zakończenie",
+        "text": "Niech ta mała strona będzie pamiątką i miłym akcentem tych Świąt. Oby przed nami było jeszcze wiele pięknych rodzinnych chwil.",
+        "signoff": "Z serdecznymi życzeniami ❤️"
+    }
+}

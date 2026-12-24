@@ -40,16 +40,40 @@ const family = [
         aliases: ["ciocia", "cioci", "ciocię", "ciociu", "natalia", "natalio", "benia", "benię"]
     },
     {
+        id: "asia",
+        name: "Asia",
+        relation: "Ciocia",
+        aliases: ["ciocia", "cioci", "ciocię", "ciociu", "asia", "asi", "asiu"]
+    },
+    {
+        id: "marta",
+        name: "Marta",
+        relation: "Ciocia",
+        aliases: ["ciocia", "cioci", "ciocię", "ciociu", "marta", "martę", "marcie"]
+    },
+    {
         id: "grandpa",
         name: "Dziadek",
         relation: "Dziadek",
         aliases: ["dziadek", "dziadka", "dziadkowi", "dziadku"]
     },
     {
-        id: "uncle",
-        name: "Wujek",
+        id: "maciej",
+        name: "Maciej",
         relation: "Wujek",
-        aliases: ["wujek", "wujka", "wujkowi", "wujku"]
+        aliases: ["wujek", "wujka", "wujkowi", "wujku", "maciej", "macieja", "macieju"]
+    },
+    {
+        id: "mikolaj",
+        name: "Mikołaj",
+        relation: "Wujek",
+        aliases: ["wujek", "wujka", "wujkowi", "wujku", "mikolaj", "mikolaja", "mikolaju"]
+    },
+    {
+        id: "adam",
+        name: "Adam",
+        relation: "Wujek",
+        aliases: ["wujek", "wujka", "wujkowi", "wujku", "adam", "adama", "adamie"]
     }
 ];
 
@@ -81,14 +105,29 @@ function normalize(text) {
 /* 4. ROZPOZNAWANIE OSOBY */
 
 function recognizePerson(text) {
-    const normalizedText = normalize(text);
-    const words = normalizedText.split(" ");
+    const words = normalize(text).split(" ");
 
-    const matches = family.filter(person =>
+    // Jeśli ktoś poda imię, ma ono pierwszeństwo przed ogólnym słowem
+    // „ciocia” lub „wujek”. Dzięki temu „dla cioci Asi” rozpozna Asię.
+    const genericAliases = [
+        "ciocia", "cioci", "ciocie", "ciocię", "ciociu",
+        "wujek", "wujka", "wujkowi", "wujku"
+    ];
+
+    const specificMatches = family.filter(person =>
         person.aliases.some(alias =>
+            !genericAliases.includes(normalize(alias)) &&
             words.includes(normalize(alias))
         )
     );
+
+    const matches = specificMatches.length > 0
+        ? specificMatches
+        : family.filter(person =>
+            person.aliases.some(alias =>
+                words.includes(normalize(alias))
+            )
+        );
 
     if (matches.length === 0) return null;
     if (matches.length > 1) return "multiple";
@@ -154,7 +193,7 @@ function getAIResponse(text) {
         normalizedText.includes("pomoc") ||
         normalizedText.includes("jak dziala")
     ) {
-        return "Napisz imię lub określenie rodzinne, np. mama, tata, babcia albo wujek. 🎁";
+        return "Napisz imię lub określenie rodzinne, np. mama, tata, babcia, ciocia albo wujek. Jeśli jest kilka takich osób, podaj imię. 🎁";
     }
 
     if (
@@ -186,7 +225,7 @@ if (chatForm && userInput && messages) {
 
         if (person === "multiple") {
             addMessage(
-                "Wspominasz o kilku osobach! Napisz, dla kogo dokładnie szukasz prezentu. 🎄",
+                "Wspominasz o kilku osobach! Mamy kilka cioć i wujków — wpisz konkretne imię, np. Asia, Marta, Maciej, Mikołaj albo Adam. 🎄",
                 "bot"
             );
             return;
@@ -293,18 +332,25 @@ function createQuiz(data) {
         const question = data.questions[current];
 
         const title = document.createElement("h3");
-        title.textContent =
-            `${current + 1}. ${question.question}`;
-
+        title.textContent = `${current + 1}. ${question.question}`;
         quizContent.appendChild(title);
+
+        const answersBox = document.createElement("div");
+        answersBox.className = "quiz-answers";
 
         question.answers.forEach((answer, index) => {
             const button = document.createElement("button");
-
+            button.type = "button";
             button.className = "quiz-answer";
             button.textContent = answer;
 
             button.addEventListener("click", () => {
+                if (button.disabled) return;
+
+                answersBox.querySelectorAll("button").forEach(item => {
+                    item.disabled = true;
+                });
+
                 if (index === question.correct) {
                     score++;
                     result.textContent = "Brawo! Dobra odpowiedź! 🎉";
@@ -312,22 +358,26 @@ function createQuiz(data) {
                     result.textContent = "Tym razem nie! Spróbuj następnego pytania. ❤️";
                 }
 
-                current++;
-
                 const nextButton = document.createElement("button");
+                nextButton.type = "button";
                 nextButton.className = "message-button";
                 nextButton.textContent =
-                    current < data.questions.length
+                    current + 1 < data.questions.length
                         ? "Następne pytanie"
                         : "Zobacz wynik";
 
-                nextButton.addEventListener("click", showQuestion);
+                nextButton.addEventListener("click", () => {
+                    current++;
+                    showQuestion();
+                }, { once: true });
 
                 quizContent.appendChild(nextButton);
             });
 
-            quizContent.appendChild(button);
+            answersBox.appendChild(button);
         });
+
+        quizContent.appendChild(answersBox);
     }
 
     section.appendChild(heading);
@@ -336,7 +386,6 @@ function createQuiz(data) {
     section.appendChild(result);
 
     showQuestion();
-
     return section;
 }
 
