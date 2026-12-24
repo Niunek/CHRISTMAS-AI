@@ -1,0 +1,82 @@
+{
+  "id": "julek",
+  "name": "Julek",
+  "relation": "Kuzyn",
+  "pageTitle": "Wesołych Świąt, Julku!",
+  "subtitle": "Mistrz LEGO i konstruktor niezwykłych światów 🧱",
+  "intro": "Julku! Ta strona jest specjalnie dla Ciebie. Uwielbiam to, że możemy razem się bawić i tworzyć różne rzeczy. Z Tobą nawet zwykły dzień może zamienić się w wielką przygodę!",
+  "about": {
+    "title": "Wyobraźnia bez granic",
+    "text": "Masz naprawdę wielką wyobraźnię i potrafisz wymyślać niesamowite rzeczy. Twoje konstrukcje z LEGO są świetne — widać, ile pomysłów potrafisz zamienić w prawdziwe budowle!"
+  },
+  "interests": {
+    "title": "Królestwo LEGO",
+    "text": "LEGO to zdecydowanie Twój świat! Budujesz super konstrukcje, tworzysz własne pomysły i pokazujesz, że z kilku klocków może powstać coś naprawdę wyjątkowego. A najlepsze jest to, że możemy się tym razem bawić!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenię?",
+    "items": [
+      "Za Twoją ogromną wyobraźnię.",
+      "Za super konstrukcje, które budujesz z LEGO.",
+      "Za wszystkie pomysły, które wpadasz do głowy.",
+      "Za to, że lubisz spędzać ze mną czas.",
+      "Za wspólną zabawę i przygody.",
+      "Za to, że potrafisz zamienić zwykłe klocki w niezwykłe budowle.",
+      "Za Twoją kreatywność.",
+      "Po prostu za to, że jesteś świetnym kuzynem!"
+    ]
+  },
+  "thanks": {
+    "title": "Dzięki, Julek!",
+    "text": "Dziękuję Ci za wspólną zabawę, wszystkie chwile spędzone razem i za to, że możemy razem wymyślać oraz budować różne rzeczy. Oby przed nami było jeszcze mnóstwo wspólnych przygód — najlepiej z wielką stertą LEGO!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci mnóstwa radości, zdrowia, szczęścia, spełnienia marzeń i jeszcze więcej genialnych pomysłów. Niech nigdy nie zabraknie Ci klocków, z których zbudujesz wszystko, co tylko wymyślisz!",
+    "signoff": "Wesołych Świąt, Julku! ❤️"
+  },
+  "quiz": {
+    "title": "Wielki quiz konstruktora LEGO",
+    "description": "Czy Julek jest gotowy na tytuł mistrza budowania?",
+    "questions": [
+      {
+        "question": "Co Julek najbardziej lubi budować?",
+        "answers": [
+          "Konstrukcje z LEGO",
+          "Zamki z piasku",
+          "Wieże z naleśników"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co pomaga Julkowi tworzyć niezwykłe budowle?",
+        "answers": [
+          "Wielka wyobraźnia",
+          "Magiczna instrukcja do wszystkiego",
+          "Pilot do telewizora"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co jest najlepsze we wspólnej zabawie?",
+        "answers": [
+          "Spędzanie razem czasu",
+          "Nuda",
+          "Chowanie wszystkich klocków"
+        ],
+        "correct": 0
+      }
+    ],
+    "ending": "Tytuł mistrza wyobraźni i LEGO trafia do Julka! 🏆🧱"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Tajny projekt konstruktora 🧱",
+    "text": "Julku, nigdy nie przestawaj wymyślać i budować. Masz świetną wyobraźnię, a Twoje pomysły potrafią zmienić zwykłe klocki w coś niesamowitego. Mam nadzieję, że zbudujemy razem jeszcze mnóstwo rzeczy!"
+  },
+  "final": {
+    "title": "Julek – mistrz wielkich konstrukcji",
+    "text": "Niech Twoja wyobraźnia zawsze podsuwa Ci nowe pomysły, a każdy kolejny zestaw LEGO będzie początkiem jeszcze większej przygody. Dzięki za wszystkie wspólne chwile i zabawę!",
+    "signoff": "Wesołych Świąt, Julku! ❤️"
+  }
+}

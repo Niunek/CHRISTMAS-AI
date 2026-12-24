@@ -1,0 +1,82 @@
+{
+  "id": "lea",
+  "name": "Lea",
+  "relation": "Kuzynka",
+  "pageTitle": "Wesołych Świąt, Leo!",
+  "subtitle": "Mistrzyni uśmiechu i własnego języka 😊",
+  "intro": "Leo! Ta strona jest specjalnie dla Ciebie! Niech będzie pełna uśmiechu, dobrej zabawy i wszystkiego, co sprawia Ci radość.",
+  "about": {
+    "title": "Język, który każdy rozumie",
+    "text": "Masz swój wyjątkowy język, który — chociaż jest tylko Twój — i tak każdy potrafi zrozumieć! To jedna z tych rzeczy, które sprawiają, że jesteś naprawdę wyjątkowa."
+  },
+  "interests": {
+    "title": "Uśmiech i zabawa",
+    "text": "Zawsze się uśmiechasz i lubisz się bawić. Dzięki temu wokół Ciebie nie brakuje radosnej atmosfery i powodów do śmiechu!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za Twój wyjątkowy język, który każdy rozumie.",
+      "Za uśmiech, który często gości na Twojej twarzy.",
+      "Za to, że lubisz się bawić.",
+      "Za radosną atmosferę, którą tworzysz.",
+      "Za Twoją wyjątkowość.",
+      "Za wszystkie wspólne chwile i zabawy.",
+      "Za to, że potrafisz poprawić humor samym uśmiechem.",
+      "Po prostu za to, że jesteś sobą!"
+    ]
+  },
+  "thanks": {
+    "title": "Dzięki, Leo!",
+    "text": "Dziękuję Ci za uśmiech, wspólną zabawę i wszystkie chwile, które dzięki Tobie są weselsze. Nie zmieniaj swojego wyjątkowego języka — to Twój znak rozpoznawczy!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci mnóstwa radości, zdrowia, szczęścia, spełnienia marzeń i wielu powodów do uśmiechu. Niech każdy dzień będzie pełen zabawy, śmiechu i cudownych chwil!",
+    "signoff": "Wesołych Świąt, Leo! ❤️"
+  },
+  "quiz": {
+    "title": "Quiz uśmiechu i tajemniczego języka",
+    "description": "Czy Lea zna wszystkie swoje supermoce?",
+    "questions": [
+      {
+        "question": "Co jest wyjątkowego w języku Lei?",
+        "answers": [
+          "Każdy go rozumie",
+          "Rozumie go tylko kosmita",
+          "Jest zapisany alfabetem LEGO"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co Lea robi bardzo często?",
+        "answers": [
+          "Uśmiecha się",
+          "Zamienia się w krzesło",
+          "Lata na księżyc"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co Lea lubi robić?",
+        "answers": [
+          "Bawić się",
+          "Oglądać schnącą farbę",
+          "Liczyć ziarenka piasku"
+        ],
+        "correct": 0
+      }
+    ],
+    "ending": "Lea zdobywa tytuł mistrzyni uśmiechu i własnego języka! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Tajna wiadomość w języku Lei 💌",
+    "text": "Lea, nigdy nie trać swojego uśmiechu i radości z zabawy. Twój własny język jest naprawdę wyjątkowy — nawet jeśli nie znamy wszystkich słów, i tak wiadomo, co chcesz nam przekazać!"
+  },
+  "final": {
+    "title": "Lea – mistrzyni uśmiechu",
+    "text": "Niech Twoje dni będą pełne śmiechu, zabawy i ludzi, przy których możesz być sobą. Twój uśmiech i wyjątkowy język to część tego, co czyni Cię tak niezwykłą!",
+    "signoff": "Wesołych Świąt, Leo! ❤️"
+  }
+}

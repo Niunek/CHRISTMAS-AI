@@ -1,0 +1,82 @@
+{
+  "id": "vivi",
+  "name": "Vivi",
+  "relation": "Kuzynka",
+  "pageTitle": "Wesołych Świąt, Vivi!",
+  "subtitle": "Mistrzyni wspólnej zabawy i dobrego humoru 🎄",
+  "intro": "Vivi! Ta strona jest specjalnie dla Ciebie. Niech przypomina Ci, ile radości może dawać wspólna zabawa i spędzanie czasu z bliskimi!",
+  "about": {
+    "title": "Zawsze jest pomysł na zabawę",
+    "text": "Bardzo lubisz bawić się z Jagodą. Wspólne zabawy to świetny sposób na tworzenie fajnych wspomnień, śmiech i wymyślanie kolejnych przygód!"
+  },
+  "interests": {
+    "title": "Vivi i Jagoda – duet do zadań specjalnych",
+    "text": "Kiedy spotykacie się z Jagodą, zawsze może wydarzyć się coś ciekawego. Oby nie zabrakło Wam pomysłów na kolejne wspólne zabawy!"
+  },
+  "reasons": {
+    "title": "Za co Cię cenimy?",
+    "items": [
+      "Za to, że lubisz spędzać czas z Jagodą.",
+      "Za wspólne zabawy i tworzenie fajnych wspomnień.",
+      "Za radość, którą dają Wam wspólne chwile.",
+      "Za wszystkie pomysły na kolejne przygody.",
+      "Za to, że potrafisz dobrze bawić się z innymi.",
+      "Za energię wkładaną we wspólne zabawy.",
+      "Za każdą chwilę, która zamienia się w miłe wspomnienie.",
+      "Po prostu za to, że jesteś wyjątkową kuzynką!"
+    ]
+  },
+  "thanks": {
+    "title": "Dzięki, Vivi!",
+    "text": "Dziękuję Ci za wszystkie miłe chwile i wspólną zabawę z Jagodą. Mam nadzieję, że będziecie miały jeszcze mnóstwo okazji do śmiechu, wymyślania zabaw i przeżywania małych przygód!"
+  },
+  "wishes": {
+    "title": "Świąteczne życzenia",
+    "text": "Życzę Ci dużo zdrowia, szczęścia, radości, spełnienia marzeń i wielu wspaniałych chwil z rodziną. Niech każdy dzień przynosi Ci coś miłego, a wspólne zabawy z Jagodą nigdy się nie kończą!",
+    "signoff": "Wesołych Świąt, Vivi! ❤️"
+  },
+  "quiz": {
+    "title": "Quiz wspólnych przygód",
+    "description": "Sprawdźmy, czy Vivi zna się na dobrej zabawie!",
+    "questions": [
+      {
+        "question": "Z kim Vivi uwielbia się bawić?",
+        "answers": [
+          "Z Jagodą",
+          "Z robotem kuchennym",
+          "Z odkurzaczem"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co najlepiej robić podczas wspólnej zabawy?",
+        "answers": [
+          "Wymyślać nowe przygody",
+          "Liczyć płytki na podłodze",
+          "Siedzieć i się nudzić"
+        ],
+        "correct": 0
+      },
+      {
+        "question": "Co zostaje po udanej wspólnej zabawie?",
+        "answers": [
+          "Fajne wspomnienia",
+          "Lista zakupów",
+          "Instrukcja obsługi pralki"
+        ],
+        "correct": 0
+      }
+    ],
+    "ending": "Vivi zdobywa tytuł mistrzyni wspólnych przygód! 🏆"
+  },
+  "surprise": {
+    "button": "Otwórz tajną wiadomość",
+    "title": "Tajna wiadomość dla Vivi 💌",
+    "text": "Vivi, obyś zawsze miała powody do uśmiechu i mnóstwo okazji do świetnej zabawy. Niech wspólne chwile z Jagodą będą pełne śmiechu i niezapomnianych przygód!"
+  },
+  "final": {
+    "title": "Vivi – mistrzyni wspólnych chwil",
+    "text": "Niech nie zabraknie Ci radości, ciekawych pomysłów i ludzi, z którymi możesz tworzyć piękne wspomnienia. Oby przed Tobą było mnóstwo wspaniałych chwil!",
+    "signoff": "Wesołych Świąt, Vivi! ❤️"
+  }
+}
