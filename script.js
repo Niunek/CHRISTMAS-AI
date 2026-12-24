@@ -1,7 +1,6 @@
-
 /* =====================================
    CHRISTMAS AI
-   Wersja 0.5
+   Wersja 0.6
    System indywidualnych podstron JSON
    ===================================== */
 
@@ -43,13 +42,13 @@ const family = [
         id: "asia",
         name: "Asia",
         relation: "Ciocia",
-        aliases: ["ciocia", "cioci", "ciocię", "ciociu", "asia", "asi", "asiu"]
+        aliases: ["asia", "asi", "asiu"]
     },
     {
         id: "marta",
         name: "Marta",
         relation: "Ciocia",
-        aliases: ["ciocia", "cioci", "ciocię", "ciociu", "marta", "martę", "marcie"]
+        aliases: ["marta", "martę", "marcie"]
     },
     {
         id: "grandpa",
@@ -61,19 +60,37 @@ const family = [
         id: "maciej",
         name: "Maciej",
         relation: "Wujek",
-        aliases: ["wujek", "wujka", "wujkowi", "wujku", "maciej", "macieja", "macieju"]
+        aliases: ["maciej", "macieja", "macieju"]
     },
     {
         id: "mikolaj",
         name: "Mikołaj",
         relation: "Wujek",
-        aliases: ["wujek", "wujka", "wujkowi", "wujku", "mikolaj", "mikolaja", "mikolaju"]
+        aliases: ["mikolaj", "mikolaja", "mikolaju"]
     },
     {
         id: "adam",
         name: "Adam",
         relation: "Wujek",
-        aliases: ["wujek", "wujka", "wujkowi", "wujku", "adam", "adama", "adamie"]
+        aliases: ["adam", "adama", "adamie"]
+    },
+    {
+        id: "julek",
+        name: "Julek",
+        relation: "Kuzyn",
+        aliases: ["julek", "julka", "julkowi", "julku"]
+    },
+    {
+        id: "vivi",
+        name: "Vivi",
+        relation: "Kuzynka",
+        aliases: ["vivi", "vivi"]
+    },
+    {
+        id: "lea",
+        name: "Lea",
+        relation: "Kuzynka",
+        aliases: ["lea", "lei", "leo"]
     }
 ];
 
@@ -107,8 +124,6 @@ function normalize(text) {
 function recognizePerson(text) {
     const words = normalize(text).split(" ");
 
-    // Jeśli ktoś poda imię, ma ono pierwszeństwo przed ogólnym słowem
-    // „ciocia” lub „wujek”. Dzięki temu „dla cioci Asi” rozpozna Asię.
     const genericAliases = [
         "ciocia", "cioci", "ciocie", "ciocię", "ciociu",
         "wujek", "wujka", "wujkowi", "wujku"
@@ -193,7 +208,7 @@ function getAIResponse(text) {
         normalizedText.includes("pomoc") ||
         normalizedText.includes("jak dziala")
     ) {
-        return "Napisz imię lub określenie rodzinne, np. mama, tata, babcia, ciocia albo wujek. Jeśli jest kilka takich osób, podaj imię. 🎁";
+        return "Napisz imię lub określenie rodzinne, np. mama, tata, babcia, ciocia albo wujek. Jeśli jest kilka takich osób, podaj konkretne imię. 🎁";
     }
 
     if (
@@ -225,7 +240,7 @@ if (chatForm && userInput && messages) {
 
         if (person === "multiple") {
             addMessage(
-                "Wspominasz o kilku osobach! Mamy kilka cioć i wujków — wpisz konkretne imię, np. Asia, Marta, Maciej, Mikołaj albo Adam. 🎄",
+                "Wspominasz o kilku osobach! Podaj konkretne imię, np. Asia, Marta, Maciej, Mikołaj, Adam, Julek, Vivi albo Lea. 🎄",
                 "bot"
             );
             return;
